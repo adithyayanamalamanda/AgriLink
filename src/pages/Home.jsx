@@ -169,13 +169,9 @@ const Home = () => {
                                         <ArrowRight className="w-5 h-5" />
                                     </Button>
                                 </Link>
-                                <Button
-                                    variant="outline"
-                                    className="h-16 px-10 rounded-2xl bg-white/10 hover:bg-white/20 backdrop-blur-md border-white/30 text-white text-lg font-bold transition-all"
-                                    onClick={() => document.getElementById('services')?.scrollIntoView({ behavior: 'smooth' })}
-                                >
+                                <a href="#services" className="h-16 px-10 rounded-2xl bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/30 text-white text-lg font-bold transition-all flex items-center justify-center">
                                     {t('home.howItWorks')}
-                                </Button>
+                                </a>
                             </div>
                         </motion.div>
                     </div>
